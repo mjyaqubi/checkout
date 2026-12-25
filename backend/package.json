@@ -83,31 +83,38 @@
     "testEnvironment": "node"
   },
   "overrides": {
+    "@nestjs/cli": {
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.8"
+    },
     "@nestjs/swagger": {
       "js-yaml": "^5.4.3"
     },
     "async": "^3.2.6",
-    "body-parser": "^1.20.3",
+    "body-parser": "^1.20.9",
     "braces": "^3.0.3",
     "cookie": "^0.7.0",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.1",
     "express": "^4.21.2",
+    "fast-uri": "^3.1.9",
     "fast-xml-parser": "^4.4.1",
-    "follow-redirects": "^1.15.6",
+    "follow-redirects": "^1.16.2",
     "glob": "^8.1.0",
     "got": "^11.8.6",
     "handlebars": "^4.7.10",
     "http-cache-semantics": "^4.1.1",
     "micromatch": "^4.0.8",
     "minimist": "^1.2.8",
+    "multer": "^2.5.0",
     "node-fetch": "^2.7.0",
     "path-to-regexp": "^0.1.12",
-    "qs": "^6.13.0",
-    "semver": "^7.6.2",
-    "tar": "^7.5.22",
+    "qs": "^6.16.1",
+    "semver": "^7.8.6",
+    "tar": "^8.0.2",
+    "terser": "^5.51.3",
     "tmp": "^0.2.3",
     "tough-cookie": "^4.1.4",
     "url-parse": "^1.5.10",
-    "ws": "^7.5.10"
+    "ws": "^7.5.14"
   }
 }
